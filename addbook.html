@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ReadNest | Add Book</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h2 class="logo">ReadNest</h2>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="addbook.html" class="active">Add Book</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="form-section">
+      <h2>Add a New Book</h2>
+
+      <!-- form must keep id="bookForm" to work with your JS -->
+      <form id="bookForm">
+        <label for="title">Book Title</label>
+        <input id="title" type="text" placeholder="Book Title" required />
+
+        <label for="author">Author</label>
+        <input id="author" type="text" placeholder="Author" required />
+
+        <label for="genre">Genre</label>
+        <input id="genre" type="text" placeholder="Genre" />
+
+        <label for="rating">Rating (1-5)</label>
+        <input id="rating" type="number" placeholder="Rating (1-5)" min="1" max="5" />
+
+        <label for="cover">Cover Image URL (optional)</label>
+        <input id="cover" type="text" placeholder="https://example.com/cover.jpg" />
+
+        <label for="notes">Notes</label>
+        <textarea id="notes" placeholder="Notes about the book"></textarea>
+
+        <div class="form-actions">
+          <button type="submit">Add Book</button>
+          <a class="btn-link" href="index.html">Cancel</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>© 2025 ReadNest. All rights reserved.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

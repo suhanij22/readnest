@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReadNest 📚</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="logo">📚 ReadNest</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="addbook.html">Add Book</a></li>
+      <li><a href="#" id="loginToggle">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== MAIN SECTION ===== -->
+  <main>
+    <section class="book-section">
+      <h2>My Book Collection</h2>
+      <div id="bookList" class="book-list"></div>
+    </section>
+
+    <!-- ===== ABOUT READNEST ===== -->
+    <section class="about-section" id="about">
+      <div class="about-content">
+        <h2>About <span>ReadNest</span></h2>
+        <p>Welcome to <strong>ReadNest</strong> — your cozy digital corner for book lovers! 🌸  
+          Whether you enjoy collecting your favorite reads, adding new discoveries, or simply organizing your library beautifully, ReadNest helps you manage it all effortlessly.  
+          Built with simplicity and love for reading.</p>
+
+        <div class="about-highlights">
+          <div class="highlight">
+            <i>📖</i>
+            <h4>Organize Your Library</h4>
+            <p>Keep all your favorite books neatly in one place.</p>
+          </div>
+          <div class="highlight">
+            <i>✨</i>
+            <h4>Personal Touch</h4>
+            <p>Add notes and ratings to make it truly yours.</p>
+          </div>
+          <div class="highlight">
+            <i>💡</i>
+            <h4>Simple Yet Beautiful</h4>
+            <p>Minimal pastel design that’s easy on the eyes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ME ===== -->
+    <section class="contact-section" id="contact">
+      <div class="contact-container">
+        <h2>Contact Me</h2>
+        <p>Have suggestions or feedback about ReadNest? I’d love to hear from you 💌</p>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea rows="4" placeholder="Your Message..." required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>© 2025 ReadNest. All rights reserved.</footer>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+
